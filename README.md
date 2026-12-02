@@ -71,19 +71,16 @@ or, again, use `columnsOverrides` in your TCA configuration.
 
 As TYPO3 Core, _cta_ is licensed under GPL2 or later. See the LICENSE file for more details.
 
-## Background, Authors & Further Maintenance
+## Credits
 
-TYPO3 is highly configurable and it is easy to add custom content types or fields to the system using a few lines of TCA
-configuration, a simple PageTS configuration to add the type to the list of elements in the New Content Element Wizard,
-and a few lines of TypoScript and a Fluid Template.
-This extension adds a content type in the same way we create custom content types for our TYPO3 projects at
-[b13](https://b13.com).
+CTA was created by David Steeb and is maintained by
+[b13 GmbH](https://b13.com/?utm_source=cta&utm_medium=readme), Stuttgart, Germany.
 
-`EXT:cta` was initially created by David Steeb in 2017 for [b13, Stuttgart](https://b13.com). We use this as a basis to
-add cta fields to `tt_content`, render buttons and cta links, add cta elements to other content types (like adding a
-call-to-action to a textmedia element) and as a general purpose "read more"-type of link field for teasers, sliders and 
-lots of different content types in general.
+We use it as a basis to add cta fields to `tt_content`, render buttons and cta links, add cta elements to other
+content types (like adding a call-to-action to a textmedia element) and as a general purpose "read more"-type of
+link field for teasers, sliders and lots of different content types in general.
 
-[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you) that help us
-deliver value in client projects. As part of the way we work, we focus on testing and best practices to ensure long-term
-performance, reliability, and results in all our code. 
+[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you?utm_source=cta&utm_medium=readme)
+that help us deliver value in client projects. As part of our work, we focus on
+testing and best practices to ensure long-term performance, reliability, and
+results in all our code.
