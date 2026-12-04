@@ -80,7 +80,7 @@ We use it as a basis to add cta fields to `tt_content`, render buttons and cta l
 content types (like adding a call-to-action to a textmedia element) and as a general purpose "read more"-type of
 link field for teasers, sliders and lots of different content types in general.
 
-[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you?utm_source=cta&utm_medium=readme)
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=cta&utm_medium=readme)
 that help us deliver value in client projects. As part of our work, we focus on
 testing and best practices to ensure long-term performance, reliability, and
 results in all our code.
