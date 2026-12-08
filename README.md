@@ -74,13 +74,13 @@ As TYPO3 Core, _cta_ is licensed under GPL2 or later. See the LICENSE file for m
 ## Credits
 
 CTA was created by David Steeb and is maintained by
-[b13 GmbH](https://b13.com/?utm_source=cta&utm_medium=readme), Stuttgart, Germany.
+[b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=cta), Stuttgart, Germany.
 
 We use it as a basis to add cta fields to `tt_content`, render buttons and cta links, add cta elements to other
 content types (like adding a call-to-action to a textmedia element) and as a general purpose "read more"-type of
 link field for teasers, sliders and lots of different content types in general.
 
-[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=cta&utm_medium=readme)
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=cta)
 that help us deliver value in client projects. As part of our work, we focus on
 testing and best practices to ensure long-term performance, reliability, and
 results in all our code.
