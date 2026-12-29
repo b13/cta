@@ -2,6 +2,12 @@
   "name": "b13/cta",
   "type": "typo3-cms-extension",
   "description": "Adds a CTA Content-type to tt_content",
+  "homepage": "https://b13.com/typo3-extensions/cta?utm_source=packagist&utm_medium=referral&utm_campaign=cta",
+  "support": {
+    "docs": "https://b13.com/typo3-extensions/cta?utm_source=packagist&utm_medium=referral&utm_campaign=cta",
+    "source": "https://github.com/b13/cta",
+    "issues": "https://github.com/b13/cta/issues"
+  },
   "license": ["GPL-2.0-or-later"],
   "extra": {
     "typo3/cms": {
